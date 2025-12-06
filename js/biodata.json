@@ -1,0 +1,14 @@
+{
+  "name": "Yogin C S",
+  "title": "Front-end Developer",
+  "age": 28,
+  "contact": {
+    "email": "yogincs7@gamil.con",
+    "phone": "+1 555 123 4567"
+  },
+  "skills": ["HTML5","CSS3 (Flexbox & Grid)","JavaScript (ES6+)","jQuery","Accessibility","Responsive Design"],
+  "education": [
+    {"year":"2015–2019","qualification":"BSc Computer Science","institution":"State University"}
+  ],
+  "interests": ["Design systems","Performance","Open source","Photography"]
+}

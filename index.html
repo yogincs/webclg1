@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Creative Resume — Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">MY RESUME</h1>
+      <nav class="main-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Biodata</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-text">
+        <h2>Hello — I'm Yogin C S</h2>
+        <p class="lead">A creative front-end developer who builds responsive, accessible and delightful web experiences.</p>
+        <p>I use semantic HTML, thoughtful CSS and interactive JavaScript to tell the story of my skills and work.</p>
+        <p><a class="cta" href="resume.html">View Resume</a> <a class="cta ghost" href="biodata.html">View Biodata</a></p>
+      </div>
+      <div class="hero-visual">
+        <!-- simple inline SVG avatar -->
+        <svg width="220" height="220" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Profile avatar">
+          <rect width="120" height="120" rx="16" fill="#f3f4f6"/>
+          <circle cx="60" cy="44" r="20" fill="#c7d2fe"/>
+          <rect x="24" y="74" width="72" height="28" rx="6" fill="#e6e9f8"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="container about">
+      <h3>About me</h3>
+      <p>I craft efficient, accessible web applications using HTML, CSS, JavaScript and progressive enhancement. I enjoy turning complex ideas into elegant UIs.</p>
+
+      <div class="feature-grid">
+        <article>
+          <h4>Design</h4>
+          <p>Balance of clarity and personality — layouts that feel modern and calm.</p>
+        </article>
+        <article>
+          <h4>Performance</h4>
+          <p>Optimised assets and mindful code for fast experiences.</p>
+        </article>
+        <article>
+          <h4>Accessibility</h4>
+          <p>Semantic HTML, keyboard support and good color contrast.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container small-interaction">
+      <h3>Try a small interaction</h3>
+      <p>Click the button to change its color (demonstrates JavaScript). A small banner appears when the page is loaded.</p>
+      <button id="colorBtn" class="btn">Change my color</button>
+      <div id="pageNotice" class="notice" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Yogin C S — Built with HTML, CSS & JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
